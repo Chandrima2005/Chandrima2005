@@ -108,8 +108,7 @@ B.Tech — Electronics & Communication · <code>CGPA 8.2</code>
 ### 🧭 Gradient Atlas
 **Learn ML by building it, not memorising it.** 24 chapters of classical ML as an explorable map, study route, live console and flashcards. Write each algorithm in plain Python, then check it against scikit-learn.
 
-<a href="https://gradient-atlas.chandrima-das.com/"><img src="https://img.shields.io/badge/Live_Demo_→-4568DC?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-<a href="https://github.com/Chandrima2005/Gradient-atlas"><img src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white"/></a><br/>
+<a href="https://gradient-atlas.chandrima-das.com/"><img src="https://img.shields.io/badge/Live_Demo_→-4568DC?style=for-the-badge&logo=googlechrome&logoColor=white"/></a><br/>
 <img src="https://img.shields.io/badge/Classical_ML-22C1C3?style=flat-square"/>
 <img src="https://img.shields.io/badge/Interactive_Learning-7CB342?style=flat-square"/>
 
@@ -119,8 +118,7 @@ B.Tech — Electronics & Communication · <code>CGPA 8.2</code>
 ### ⚛️ InDEx n/γ Discrimination
 **A neutron's acoustic signature vs a gamma-ray's.** Built with SINP for a superheated-liquid dark-matter detector: pulse localization, 512-D STFT features, LR & SVM from scratch on the real 200-event dataset. Drop in a waveform and it classifies **in your browser**.
 
-<a href="https://neutron-gamma-detector.chandrima-das.com/"><img src="https://img.shields.io/badge/Live_Dashboard_→-FF8A3D?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-<a href="https://github.com/Chandrima2005/neutron-gamma-detector"><img src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white"/></a><br/>
+<a href="https://neutron-gamma-detector.chandrima-das.com/"><img src="https://img.shields.io/badge/Live_Dashboard_→-FF8A3D?style=for-the-badge&logo=googlechrome&logoColor=white"/></a><br/>
 <img src="https://img.shields.io/badge/STFT-12C2E9?style=flat-square"/>
 <img src="https://img.shields.io/badge/SVM-B24592?style=flat-square"/>
 <img src="https://img.shields.io/badge/Physics_Research-C471ED?style=flat-square"/>
@@ -136,7 +134,6 @@ B.Tech — Electronics & Communication · <code>CGPA 8.2</code>
 
 **🚗 ANPR — Number Plate Recognition**<br/>
 <sub>Reads Indian number plates from images and video: YOLOv8 detects vehicles & plates, OCR reads them, an LLM cross-check fixes look-alike characters. Also detects vehicle type and colour.</sub><br/>
-<a href="https://github.com/Chandrima2005/ANPR/tree/ANPR_Chandrima"><img src="https://img.shields.io/badge/Source_→-E34F26?style=flat-square&logo=github&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/YOLOv8-00FFFF?style=flat-square"/>
 <img src="https://img.shields.io/badge/EasyOCR-555?style=flat-square"/>
 
@@ -146,7 +143,6 @@ B.Tech — Electronics & Communication · <code>CGPA 8.2</code>
 **📚 Marginalia — RAG Q&A**<br/>
 <sub>*Ask the document, not the internet.* Upload a PDF and get answers grounded only in its most relevant passages.</sub><br/>
 <a href="https://rag-doc-qa-by-chandrima.netlify.app/"><img src="https://img.shields.io/badge/Live_Demo_→-FC4A1A?style=flat-square&logo=netlify&logoColor=white"/></a>
-<a href="https://github.com/Chandrima2005/rag-doc-qa"><img src="https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/RAG-8E44AD?style=flat-square"/>
 
 </td>
@@ -156,7 +152,6 @@ B.Tech — Electronics & Communication · <code>CGPA 8.2</code>
 
 **👁️ StereoVision Pro**<br/>
 <sub>Depth and distance from stereo image pairs using SGBM disparity and camera EXIF data, shown as an interactive heatmap.</sub><br/>
-<a href="https://github.com/Chandrima2005/depth-estimation-using-stereo-images"><img src="https://img.shields.io/badge/Source_→-7B2FF7?style=flat-square&logo=github&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
 
 </td>
@@ -165,14 +160,13 @@ B.Tech — Electronics & Communication · <code>CGPA 8.2</code>
 **🏗️ Construction Copilot**<br/>
 <sub>*Measured, not guessed.* Ask distribution boards, building plans and circuits anything in plain English. Every number is measured from the DXF and every rule is cited from the spec PDF, with pass/fail compliance checks. Runs online or fully offline on desktop.</sub><br/>
 <a href="https://cad.chandrima-das.com/"><img src="https://img.shields.io/badge/Live_Demo_→-F7931E?style=flat-square&logo=googlechrome&logoColor=white"/></a>
-<a href="https://github.com/Chandrima2005/pdfdxf2summery"><img src="https://img.shields.io/badge/Source-181717?style=flat-square&logo=github&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/CAD_%2F_DXF-2E86DE?style=flat-square"/>
 <img src="https://img.shields.io/badge/LLM_Agent-8E44AD?style=flat-square"/>
 
 </td>
 </tr>
 </table>
-<sub>🚧 More robotics, vision and ML repos coming soon — <a href="https://github.com/Chandrima2005?tab=repositories">browse all repositories</a> or see everything at <a href="https://www.chandrima-das.com">chandrima-das.com</a>.</sub>
+<sub>🚧 More robotics, vision and ML repos coming soon — see everything at <a href="https://www.chandrima-das.com">chandrima-das.com</a>.</sub>
 
 ## 🧰 Tech Stack
 <p align="center">
