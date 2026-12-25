@@ -103,6 +103,22 @@ B.Tech — Electronics & Communication · <code>CGPA 8.2</code>
 ## 🚀 Featured Projects
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+### 📦 Retail Demand Forecasting
+**How many units will a store sell in the next 28 days, and how many should it order?** Forecasts 823 Walmart food products across 3 stores (M5 data) from raw CSVs to a live service: SQL features in DuckDB with a leakage test, LightGBM with time-based validation and MLflow tracking, SHAP explanations, a FastAPI service in Docker, drift and error monitoring, and a dashboard that turns the forecast into a weekly order plan with a chosen risk level. Store-level error of **7%** (MAPE) on validation, beating seasonal-naive and moving-average baselines.
+
+<a href="https://forecast.chandrima-das.com/"><img src="https://img.shields.io/badge/Live_Dashboard_→-2E7D32?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+<a href="https://github.com/Chandrima2005/retail-demand-forecasting"><img src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white"/></a><br/>
+<img src="https://img.shields.io/badge/DuckDB_SQL-FFF000?style=flat-square&logo=duckdb&logoColor=black"/>
+<img src="https://img.shields.io/badge/LightGBM-9ACD32?style=flat-square"/>
+<img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🧭 Gradient Atlas
@@ -170,8 +186,8 @@ B.Tech — Electronics & Communication · <code>CGPA 8.2</code>
 
 ## 🧰 Tech Stack
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,js,html,css,tailwind,flask,opencv,sklearn,tensorflow,netlify,git,linux,vscode&perline=13" /><br/>
-<sub>Machine Learning · LLMs · Gen AI · LangChain · RAG · NumPy · Pandas · Matplotlib · Power BI · Gemini</sub>
+<img src="https://skillicons.dev/icons?i=python,js,html,css,tailwind,flask,fastapi,docker,opencv,sklearn,tensorflow,netlify,git,linux,vscode&perline=15" /><br/>
+<sub>Machine Learning · LLMs · Gen AI · LangChain · RAG · NumPy · Pandas · DuckDB · SQL · LightGBM · MLflow · Matplotlib · Power BI · Gemini</sub>
 </p>
 
 <div align="center">
